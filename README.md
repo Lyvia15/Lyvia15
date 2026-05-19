@@ -1,10 +1,10 @@
-👩🏻‍💻 Lyvia De Souza Melo
+ ## 👩🏻‍💻 Lyvia De Souza Melo
 
  **`Desenvolvedora de Sistemas`**
 
 Sou desenvolvedora de sistemas formada pelo curso técnico na ETEC Juscelino Kubitschek de Oliveira (concluído em 2025). Estou em busca da minha primeira oportunidade profissional, com foco em estágio, para colocar em prática tudo que aprendi na teoria e continuar evoluindo na área de tecnologia.
 
-🎓 Formação técnica em Desenvolvimento de Sistemas
+## 🎓 Formação técnica em Desenvolvimento de Sistemas
 
 💻 Interesse em front-end e redes
 
